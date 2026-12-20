@@ -1,0 +1,8 @@
+{
+  "scope": "EPUB 电子书容器与资源完整性校验器，检查 application/epub+zip 声明、OPF 清单存在及缺失资源/字体诊断。",
+  "domain": "mimetype、OPF 清单、缺失资源数与章节数共 16 组 EPUB 校验。",
+  "mutant": [
+    "    if missing_assets > 0 {",
+    "    if missing_assets > 2 {"
+  ]
+}

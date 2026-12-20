@@ -1,7 +1,7 @@
 namespace publish_epubcheck;
 
 import std;
-import .internal.core;
+import .internal.publish_epubcheck_core;
 
 struct EpubReport {
     ok:             bool = false,
@@ -18,7 +18,7 @@ fn epubcheck_diagnostic(rc: i64) -> const u8[:] {
 }
 
 fn check_assets(mimetype: const u8[:], has_opf: bool, spine_chapters: i64, missing_assets: i64) -> EpubReport {
-    if !core::is_epub_mime(mimetype) {
+    if !publish_epubcheck_core::is_epub_mime(mimetype) {
         return EpubReport { ok: false, rc: 1, .. };
     }
     if !has_opf {

@@ -1,4 +1,4 @@
-namespace core;
+namespace publish_epubcheck_core;
 
 import std;
 

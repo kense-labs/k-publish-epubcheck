@@ -1,6 +1,6 @@
 # k-publish-epubcheck
 
-K1958 · 电子书资源校验 · **v0.1.0** · K `>=0.8.5` · [MIT](LICENSE) · [生态目录](https://github.com/kense-labs/kense/tree/main/ecosystem)
+K1958 · 电子书资源校验 · **v0.1.1** · K `>=0.8.5` · [MIT](LICENSE) · [生态目录](https://github.com/kense-labs/kense/tree/main/ecosystem)
 
 EPUB 电子书容器与资源完整性校验器，检查 application/epub+zip 声明、OPF 清单存在及缺失资源/字体诊断。
 
@@ -11,7 +11,7 @@ EPUB 电子书容器与资源完整性校验器，检查 application/epub+zip �
 在消费项目运行以下命令安装并锁定兼容版本，随后在源码中 `import publish_epubcheck;`：
 
 ```sh
-k add kense-labs/k-publish-epubcheck --version "^0.1.0"
+k add kense-labs/k-publish-epubcheck --version "^0.1.1"
 k lock
 k audit
 ```

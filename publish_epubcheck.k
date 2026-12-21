@@ -9,7 +9,7 @@ struct EpubReport {
     spine_chapters: i64  = 0,
 }
 
-fn epubcheck_diagnostic(rc: i64) -> const u8[:] {
+inline fn epubcheck_diagnostic(rc: i64) -> const u8[:] {
     if rc == 0 { return "ok"; }
     if rc == 1 { return "invalid_epub_mimetype"; }
     if rc == 2 { return "missing_opf_package_manifest"; }
@@ -17,7 +17,7 @@ fn epubcheck_diagnostic(rc: i64) -> const u8[:] {
     return "empty_epub_spine";
 }
 
-fn check_assets(mimetype: const u8[:], has_opf: bool, spine_chapters: i64, missing_assets: i64) -> EpubReport {
+inline fn check_assets(mimetype: const u8[:], has_opf: bool, spine_chapters: i64, missing_assets: i64) -> EpubReport {
     if !publish_epubcheck_core::is_epub_mime(mimetype) {
         return EpubReport { ok: false, rc: 1, .. };
     }

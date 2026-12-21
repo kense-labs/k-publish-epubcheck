@@ -1,6 +1,6 @@
 # 有限域契约验证
 
-- 实现提交 `6e6e6adf02d79d3ae7f18ea51f0503af79de87f1`，工具 `k v0.8.5 (runtime 05df1a2ae2ee)`
+- 实现提交 `1ea0529317c3de3cf91c34248174dfe19b7001eb`，工具 `k v0.8.5 (runtime 05df1a2ae2ee)`
 - [端到端程序](../tests/e2e.k) 通过。验证范围为EPUB 电子书容器与资源完整性校验器，检查 application/epub+zip 声明、OPF 清单存在及缺失资源/字体诊断。
 - [独立判据及枚举](model.k) 生成 16 个观察值，期望为真的有 1 个，为假的有 15 个。
 - 输入边界为mimetype、OPF 清单、缺失资源数与章节数共 16 组 EPUB 校验。
